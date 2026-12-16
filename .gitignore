@@ -14,7 +14,4 @@ build/
 .coverage
 htmlcov/
 node_modules
-.env
-.env.*
-.env.local
-.env.production
+config.bat
